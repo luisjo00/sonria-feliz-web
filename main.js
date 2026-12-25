@@ -4,10 +4,10 @@
 /* ===== DATOS DEL NEGOCIO (edita aquí) ===== */
 const NEGOCIO = {
   nombre: 'Sonría Feliz',
-  whatsapp: '573212076620',            // wa.me de la bio de Instagram
+  whatsapp: '573134308017',            // WhatsApp de Luis: propuesta sin encargo (su decisión)
   mensajes: {
-    general: 'Hola Sonría Feliz, vi su página web y quiero agendar una cita.',
-    valoracion: 'Hola Sonría Feliz, vi su página web y quiero una valoración para un tratamiento.',
+    general: 'Hola Luis, vi la propuesta de página web de Sonría Feliz y quiero saber más.',
+    valoracion: 'Hola Luis, vi la propuesta de página web de Sonría Feliz y quiero saber más.',
   },
   mapa: 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent('Clínica Odontológica Sonría Feliz, Av. 4E No. 6-113, Sayago, Cúcuta'),
   instagram: 'https://www.instagram.com/sonriafeliz/',
